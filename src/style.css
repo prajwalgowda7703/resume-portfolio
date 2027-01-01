@@ -281,7 +281,10 @@ cite { font-style: normal; }
 }
 
 @media (max-width: 63.99rem) {
-  .copy { max-width: 36rem; margin-inline: auto; align-content: end; padding-bottom: var(--s-3); gap: var(--s-2); }
+  /* Nothing is pinned here. A swipe has to move the page, always. */
+  .project { height: auto; }
+  .copy { position: relative; height: auto; min-height: 100svh; max-width: 36rem; margin-inline: auto; align-content: end; padding-bottom: var(--s-3); gap: var(--s-2); }
+  #stage { height: 100lvh; } /* keeps its size when the browser's own bars slide away */
   .output { min-height: 6rem; }
   .figure strong { font: 600 2rem/2.5rem var(--display); }
 }
@@ -303,6 +306,13 @@ cite { font-style: normal; }
   .roomy { display: none; }
   .study thead th { white-space: normal; vertical-align: bottom; }
   .output { min-height: 6.5rem; }
+}
+
+/* A phone on its side: text beside the glass */
+@media (max-width: 63.99rem) and (orientation: landscape) {
+  .copy { max-width: 50%; margin-inline: 0 auto; align-content: center; padding-block: 5rem var(--s-3); }
+  .copy h2 { font: 600 2rem/2.5rem var(--display); }
+  .copy .lead { font: 400 1rem/1.5rem var(--text); }
 }
 
 @media (max-width: 47.99rem) and (max-height: 50rem) {

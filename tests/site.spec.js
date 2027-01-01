@@ -190,6 +190,49 @@ test('the menu stays in place when a setting changes', async ({ page }) => {
   await expect(page.getByRole('option', { name: 'Copy email address' })).toHaveAttribute('aria-selected', 'true')
 })
 
+test('every swipe moves the page', async ({ page }, info) => {
+  test.skip(info.project.name !== 'phone', 'touch only')
+  await openPage(page)
+  const touch = await page.context().newCDPSession(page)
+  const copies = page.locator('.project:not(.warm) .copy')
+  const look = () => copies.evaluateAll((all) => all.map((e) => e.getBoundingClientRect().top))
+  const screen = page.viewportSize().height
+  const swipe = async () => {
+    await touch.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: 200, y: 640 }] })
+    for (let i = 1; i <= 10; i++) await touch.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: 200, y: 640 - i * 32 }] })
+    await page.waitForTimeout(120) // a gentle swipe, held at the end, so the page does not coast
+    await touch.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+    await page.waitForTimeout(100)
+  }
+  const end = await page.locator('#solid').evaluate((e) => e.getBoundingClientRect().top + scrollY)
+  let before = await look()
+  let swipes = 0
+  while (await page.evaluate(() => scrollY) < end && swipes < 40) {
+    await swipe()
+    swipes++
+    const after = await look()
+    after.forEach((top, i) => {
+      if (Math.abs(before[i]) < screen || Math.abs(top) < screen) expect(before[i] - top, `project ${i + 1} on swipe ${swipes}`).toBeGreaterThan(200)
+    })
+    before = after
+  }
+  // Six screens, a little over a third of a screen per swipe.
+  expect(swipes).toBeLessThanOrEqual(20)
+})
+
+test('a phone on its side shows whole projects', async ({ page }, info) => {
+  test.skip(info.project.name !== 'phone', 'phones only')
+  for (const size of [{ width: 844, height: 390 }, { width: 667, height: 375 }]) {
+    await page.setViewportSize(size)
+    await openPage(page)
+    for (const id of ['papers', 'raodeblur', 'medsam', 'mmwave', 'captions']) {
+      const room = await page.locator(`#${id}`).evaluate((e) => e.querySelector('h2').getBoundingClientRect().top - e.getBoundingClientRect().top)
+      expect(room, `${id} title clears the navigation`).toBeGreaterThanOrEqual(72)
+    }
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(size.width)
+  }
+})
+
 test('scrolling is smooth and nothing jumps', async ({ page }, info) => {
   await page.addInitScript(() => {
     window.shift = 0

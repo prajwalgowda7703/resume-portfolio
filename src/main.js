@@ -8,9 +8,12 @@ const stops = [...document.querySelectorAll('[data-stop]')]
 const sheets = [...document.querySelectorAll('.sheets a')]
 const navLinks = [...document.querySelectorAll('.nav nav a')]
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+const flowing = matchMedia('(max-width: 63.99rem)')
+const sideways = matchMedia('(orientation: landscape)')
 
 let resting = 0
 let tops = []
+let heights = []
 let cover = [0, 0]
 let screen = innerHeight
 let stop = 0
@@ -155,10 +158,11 @@ function measure() {
   screen = innerHeight
   const y = scrollY
   tops = stops.map((s) => s.getBoundingClientRect().top + y)
+  heights = stops.map((s) => s.offsetHeight)
   const box = $('solid').getBoundingClientRect()
   cover = [box.top + y, box.bottom + y]
   makeRoom()
-  stage?.setText(document.querySelector('.hero-text').getBoundingClientRect().bottom + y, document.querySelector('.contact-text').getBoundingClientRect().bottom + y - (document.documentElement.scrollHeight - screen))
+  stage?.setText(document.querySelector('.hero-text').getBoundingClientRect().bottom + y, document.querySelector('.contact-text').getBoundingClientRect().bottom + y - (document.documentElement.scrollHeight - screen), Math.min(screen, heights[0]))
   read()
 }
 function read() {
@@ -170,11 +174,17 @@ function read() {
   stop = next === undefined ? i : i + Math.min(1, Math.max(0, 1 - (next - y) / (screen * 0.9)))
   visible = y < cover[0] || y + screen > cover[1]
   stage?.setStop(stop)
+  // On phones and tablets nothing is pinned: each sheet moves with its own text, so every swipe moves the page.
+  stage?.setDrift(flowing.matches ? tops.slice(1, 6).map((top, k) => {
+    const at = top - y
+    // Side by side, a sheet waits beside text that is taller than the screen.
+    return sideways.matches && at < 0 ? Math.min(0, at + heights[k + 1] - screen) : at
+  }) : null)
   root.classList.toggle('away', stop > 0.25)
   const place = y + screen * 0.5
   const here = place >= cover[1] ? 2 : place >= cover[0] ? 1 : stop > 0.5 ? 0 : -1
   const rest = Math.round(stop)
-  if (Math.abs(stop - rest) < 0.02 && rest !== resting) {
+  if (Math.abs(stop - rest) < (flowing.matches ? 0.3 : 0.02) && rest !== resting) {
     resting = rest
     if (rest > 0 && rest < 6) arrive(rest - 1)
   }

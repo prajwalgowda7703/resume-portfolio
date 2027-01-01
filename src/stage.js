@@ -379,6 +379,8 @@ export function createStage(canvas) {
   let textEnd = [400, 400]
   const rooms = Array(PANES).fill(330)
   let roomGoals = [...rooms]
+  let drift = null // how far each sheet is scrolled from its resting place, in px, when it moves with the page
+  let fold = 0 // height of the first screen, when it is shorter than the canvas
   const tilt = { x: 0, y: 0, toX: 0, toY: 0 }
   const roomTint = [1, 1, 1]
   let roomMix = 0
@@ -403,7 +405,7 @@ export function createStage(canvas) {
     // In the opening and closing views, fit the glass between the words and the labels.
     const unit = VISIBLE_H / height
     const top = (height / 2 - (closing ? textEnd[1] : textEnd[0]) - 24) * unit
-    const floor = (72 - height / 2) * unit
+    const floor = (72 + Math.max(0, height - (fold || height)) - height / 2) * unit
     const scale = clamp(Math.min(view / (wide ? 6.7 : 3.7), (top - floor) / (PANE_H * 1.09)), 0.3, 1.16)
     const gap = (closing ? 0.56 : 0.9) * scale * (wide ? 1 : 0.7)
     const low = wide && !closing ? floor + PANE_H * 0.545 * scale : (top + floor) / 2
@@ -422,8 +424,11 @@ export function createStage(canvas) {
       // Turn each sheet to match the angle it is seen from, so all five look alike.
       const railTurn = mix(-0.9, -0.66, lift) - Math.atan(railX / EYE) + tilt.x * 0.07
       pose.at[0] = mix(railX, columnX, t)
-      pose.at[1] = mix(low + lift * 0.14, columnY - away * (wide ? 3.9 : 5), t)
-      pose.at[2] = mix(lift * 0.3, -Math.min(2, Math.abs(away)) * 0.9, t)
+      const back = -Math.min(2, Math.abs(away)) * 0.9
+      // Moving with the page means the same distance on screen, however far back the sheet stands.
+      const columnAt = drift ? (columnY - drift[i] * unit) * (EYE - back) / EYE : columnY - away * (wide ? 3.9 : 5)
+      pose.at[1] = mix(low + lift * 0.14, columnAt, t)
+      pose.at[2] = mix(lift * 0.3, back, t)
       pose.turnY = mix(railTurn, -0.20 + away * 0.24 + tilt.x * 0.16, t)
       pose.turnX = mix(tilt.y * 0.04, clamp(away, -1, 1) * 0.34 + tilt.y * 0.10, t)
       pose.size = mix(scale * (wide ? 1 : 1.08), columnSize, t)
@@ -572,7 +577,8 @@ export function createStage(canvas) {
     frame,
     resize,
     setStop(v) { stopGoal = v },
-    setText(opening, ending) { textEnd = [opening, ending] },
+    setText(opening, ending, firstScreen) { textEnd = [opening, ending]; fold = firstScreen },
+    setDrift(v) { drift = v },
     setRooms(tops) { roomGoals = tops },
     setNight(v) { nightGoal = v ? 1 : 0 },
     setHover(i) { hovered = i },
