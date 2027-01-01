@@ -1,0 +1,22 @@
+{
+  "name": "prajwal-gowda-portfolio",
+  "private": true,
+  "version": "4.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource-variable/wix-madefor-display": "^6.0.2",
+    "@fontsource-variable/wix-madefor-text": "^6.0.3",
+    "@playwright/test": "^1.66.1",
+    "vite": "^8.4.6"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

@@ -1,0 +1,8 @@
+_archive
+.claude
+.impeccable
+node_modules
+dist
+portfolio
+tests
+test-results

@@ -1,475 +1,365 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
-
-      <!--=============== REMIXICONS ===============-->
-      <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive portfolio website</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         <nav class="nav container">
-            <a href="#" class="nav__logo">
-               Prajwal <span>Gowda</span> 
-            </a>
-
-            <div class="nav__menu" id="nav-menu">
-               <ul class="nav__list">
-                  <li class="nav__item">
-                     <a href="#home" class="nav__link active-link">Home</a>
-                  </li>
-
-                  <li class="nav__item">
-                     <a href="#about" class="nav__link">About</a>
-                  </li>
-
-                  <li class="nav__item">
-                     <a href="#education" class="nav__link">Qualification</a>
-                  </li>
-
-                  <li class="nav__item">
-                     <a href="#projects" class="nav__link">Projects</a>
-                  </li>
-
-                  <li class="nav__item">
-                     <a href="#contact" class="nav__link">Contact</a>
-                  </li>
-               </ul>
-
-               <!-- Close Button -->
-                <div class="nav__close" id="nav-close">
-                  <i class="ri-close-line"></i>
-                </div>
-            </div>
-
-            <!-- Toggle Button -->
-             <div class="nav__toggle" id="nav-toggle">
-               <i class="ri-menu-line"></i>
-             </div>
-         </nav>
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home section" id="home">
-            <div class="home__container container grid">
-               <div class="home__content">
-                  <div class="home__data">
-                     <h3 class="home__subtitle">
-                        Hello, <span>I'm</span>
-                     </h3>
-
-                     <h1 class="home__title">Prajwal Gowda</h1>
-
-                     <h3 class="home__education">Graduate Student</h3>
-
-                     <p class="home__description">
-                        A Graduate Student At <b>Stony Brook Univeristy</b> , New York, USA.
-                     </p>
-
-                     <a href="#contact" class="button">Contact Me</a>
-                  </div>
-
-                  <div class="home__social">
-                     <a href="https://github.com/prajwalgowda7703" target="_blank" class="home__social-link">
-                        <i class="ri-github-fill"></i>
-                     </a>
-
-                     <a href="https://www.linkedin.com/in/prajwal-gowda7703" target="_blank" class="home__social-link">
-                        <i class="ri-linkedin-box-line"></i>
-                     </a>
-
-                     <a href="mailto:prajwalgowda7703@gmail.com" target="_blank" class="home__social-link">
-                        <i class="ri-mail-line"></i>
-                     </a>
-                  </div>
-               </div>
-
-               <div class="home__image">
-                  <svg class="home__blob" viewBox="0 0 550 591" xmlns="http://www.w3.org/2000/svg">
-                     <mask id="maskBlob" mask-type="alpha">
-                        <path d="M263 47.1782C270.426 42.891 279.574 42.891 287 47.1782L501.157 
-                        170.822C508.583 175.109 513.157 183.032 513.157 191.606V438.894C513.157 
-                        447.468 508.583 455.391 501.157 459.678L287 583.322C279.574 587.609 270.426 
-                        587.609 263 583.322L48.843 459.678C41.4174 455.391 36.843 447.468 36.843 
-                        438.894V191.606C36.843 183.032 41.4174 175.109 48.843 170.822L263 47.1782Z"/>
-                     </mask>
-                     <g mask="url(#maskBlob)">
-                        <path d="M263 47.1782C270.426 42.891 279.574 42.891 287 47.1782L501.157 
-                        170.822C508.583 175.109 513.157 183.032 513.157 191.606V438.894C513.157 
-                        447.468 508.583 455.391 501.157 459.678L287 583.322C279.574 587.609 270.426 
-                        587.609 263 583.322L48.843 459.678C41.4174 455.391 36.843 447.468 36.843 
-                        438.894V191.606C36.843 183.032 41.4174 175.109 48.843 170.822L263 47.1782Z"/>
-                  
-                        <rect x="37" width="476" height="630" fill="url(#pattern0)"/>
-                     </g>
-                  
-                     <rect x="37" width="476" height="300" fill="url(#pattern1)"/>
-                  
-                     <defs>
-                        <pattern id="pattern0" patternContentUnits="objectBoundingBox" width="1" height="1">
-                           <use href="#imageBlob" transform="matrix(0.00143057 0 0 0.00108108 0.0404062 0)"/>
-                        </pattern>
-                  
-                        <pattern id="pattern1" patternContentUnits="objectBoundingBox" width="1" height="1">
-                           <use href="#imageBlob" transform="matrix(0.00143057 0 0 0.00226984 0.0404062 0)"/>
-                        </pattern>
-                  
-                        <!-- Insert your profile (recommended size: 640 x 940) -->
-                        <image class="home__img" id="imageBlob" width="640" height="925" href="/assets/img/profile.png"/>
-                     </defs>
-                  </svg>
-               </div>
-            </div>
-         </section>
-
-         <!--==================== ABOUT ====================-->
-         <section class="about section" id="about">
-            <div class="about__container container grid">
-               <div class="about__data">
-                  <h3 class="section__subtitle">
-                     My <span>Intro</span>
-                  </h3>
-
-                  <h2 class="section__title">
-                     About Me
-                  </h2>
-
-                  <p class="about__description">
-                     Graduate student in Computer Engineering with strong proficiency in programming languages, including Java, Python, and C++. 
-                     Possesses a solid foundation in advanced object-oriented programming, data structures, and algorithms. 
-                     Skilled in tackling complex engineering problems with a research-driven approach and a collaborative mindset, honed through hands-on projects and academic initiatives. 
-                     Enthusiastic about applying technical expertise to innovative solutions and contributing to cutting-edge developments in the field.
-                  </p>
-
-                  <a href="/assets/pdf/Prajwal-Resume.pdf" download="" class="button">Download Resume</a>
-               </div>
-
-               <div class="about__image">
-                  <svg class="about__blob" viewBox="0 0 550 592" fill="none" xmlns="http://www.w3.org/2000/svg">
-                     <mask id="maskBorder" mask-type="alpha">
-                        <path d="M263 48.1782C270.426 43.891 279.574 43.891 287 48.1782L501.157 
-                        171.822C508.583 176.109 513.157 184.032 513.157 192.606V439.894C513.157 
-                        448.468 508.583 456.391 501.157 460.678L287 584.322C279.574 588.609 
-                        270.426 588.609 263 584.322L48.843 460.678C41.4174 456.391 36.843 448.468 36.843 
-                        439.894V192.606C36.843 184.032 41.4174 176.109 48.843 171.822L263 48.1782Z" fill="black"/>
-                     </mask>
-                     <g mask="url(#maskBorder)">
-                        <rect x="37" width="476" height="630" fill="url(#pattern2)"/>
-                        
-                        <path d="M285 51.6423L499.157 175.286C505.345 178.859 509.157 185.461 509.157 
-                        192.606V439.894C509.157 447.039 505.345 453.641 499.157 457.214L285 
-                        580.858C278.812 584.43 271.188 584.43 265 580.858L50.843 457.214C44.655 453.641 
-                        40.843 447.039 40.843 439.894V192.606C40.843 185.461 44.655 178.859 50.843 
-                        175.286L265 51.6423C271.188 48.0697 278.812 48.0696 285 51.6423Z" stroke="black" stroke-width="10"/>
-                     </g>
-                  
-                     <rect x="37" width="476" height="300" fill="url(#pattern3)"/>
-                  
-                     <defs>
-                        <pattern id="pattern2" patternContentUnits="objectBoundingBox" width="1" height="1">
-                           <use href="#imageBorder" transform="matrix(0.00143057 0 0 0.00108108 0.0404062 0)"/>
-                        </pattern>
-                  
-                        <pattern id="pattern3" patternContentUnits="objectBoundingBox" width="1" height="1">
-                           <use href="#imageBorder" transform="matrix(0.00143057 0 0 0.00226984 0.0404062 0)"/>
-                        </pattern>
-                  
-                        <!-- Insert your profile (recommended size: 640 x 940) -->
-                        <image class="about__img" id="imageBorder" width="640" height="940" href="/assets/img/profile.png"/>
-                     </defs>
-                  </svg>
-               </div>
-            </div>
-         </section>
-
-         <!--==================== SKILLS ====================-->
-         <section class="skills section">
-            <div class="skills__container container grid">
-               <div class="skills__data">
-                  <h3 class="section__subtitle">
-                     Professional <span>Skills</span>
-                  </h3>
-
-                  <h2 class="section__title">
-                     My Skills
-                  </h2>
-
-                  <p class="skills__description">
-                     A concise section showcasing the technical and professional abilities essential 
-                     for delivering high-quality solutions and driving project success.
-                  </p>
-
-                  <a href="#projects" class="button">View Projects</a>
-               </div>
-
-               <div class="skills__content">
-                  <ol class="skills__group">Web Technologies
-                     <li class="skills__item">HTML & CSS</li>
-                     <li class="skills__item">JavaScript</li>
-                     <li class="skills__item">Bootstrap</li>
-                     <li class="skills__item">React</li>
-                  </ol>
-
-                  <ol class="skills__group" start="5">Database
-                     <li class="skills__item">Git & GitHub</li>
-                     <li class="skills__item">MongoDB</li>
-                     <li class="skills__item">MySQL</li>
-                  </ol>
-
-                  <ol class="skills__group" start="8">Programming Languages
-                     <li class="skills__item">C++</li>
-                     <li class="skills__item">Java</li>
-                     <li class="skills__item">Python</li>
-                  </ol>
-               </div>
-            </div>
-         </section>
-
-         <!--==================== EDUCATION ====================-->
-         <section class="education section" id="education">
-            <h3 class="section__subtitle">
-               My <span>Education</span>
-            </h3>
-
-            <h2 class="section__title">
-               Qualification
-            </h2>
-
-            <div class="education__container container grid">
-               <article class="education__card">
-                  <i class="ri-book-open-line education__icon"></i>
-
-                  <h2 class="education__title">Class 12th</h2>
-
-                  <p class="education__description">
-                     RNS PU College.
-                     <div class="year"><i class="ri-calendar-event-line"></i> - 2020</div>
-                     <ul class="education__group">
-                        <li class="education__item"><i class="ri-checkbox-line"></i> Area of Study: PCMCs.</li>
-                        <li class="education__item"><i class="ri-checkbox-line"></i> Scored 77.56%.</li>
-                     </ul>
-                  </p>
-               </article>
-
-               <article class="education__card">
-                  <i class="ri-graduation-cap-line education__icon"></i>
-
-                  <h2 class="education__title">Bachelor's of Engineering</h2>
-
-                  <p class="education__description">
-                     K S School of Engineering and Management.
-                     <div class="year"><i class="ri-calendar-event-line"></i> 2020 - 2024</div>
-                     <ul class="education__group">
-                        <li class="education__item"><i class="ri-checkbox-line"></i> Completed core coursework in Information Technology, 
-                           encompassing Data Structures and Algorithms (DSA), Embedded Systems, Design Analysis and Algorithms, 
-                           Operating Systems, and Computer Architecture.</li>
-                        <li class="education__item"><i class="ri-checkbox-line"></i> Achieved an aggregate CGPA of 8.42.</li>
-                        <li class="education__item"><i class="ri-checkbox-line"></i> Served as an Internal Service Director(ISD) in the Rotaract Club of KSSEM for the year 2023-2024.</li>
-                        <li class="education__item"><i class="ri-checkbox-line"></i> Participated in and completed the Google Developer Student Club program at KSSEM.</li>
-                     </ul>
-                  </p>
-                  </p>
-               </article>
-
-               <article class="education__card">
-                  <i class="ri-graduation-cap-line education__icon"></i>
-
-                  <h2 class="education__title">Master's in Computer Engineering</h2>
-
-                  <p class="education__description">
-                     Stony Brook University.
-                     <div class="year"><i class="ri-calendar-event-line"></i> Present </div>
-                     <ul class="education__group">
-                        <li class="education__item"><i class="ri-checkbox-line"></i> Currently pursuing coursework in Advanced Database Systems, Computer Vision,
-                            Artificial Intelligence and Machine Learning, and Embedded Systems, 
-                            focusing on solving real-world engineering challenges through practical and research-oriented approaches.</li>
-                     </ul>
-                  </p>
-                  </p>
-               </article>
-            </div>
-         </section>
-
-         <!--==================== PROJECTS ====================-->
-         <section class="projects section" id="projects">
-            <h3 class="section__subtitle">
-               My <span>Projects</span>
-            </h3>
-
-            <h2 class="section__title">
-               Recent Projects
-            </h2>
-
-            <div class="projects__container container grid">
-               <article class="projects__card">
-                  <img src="assets/img/prajai.png" alt="projects image" class="projects__img">
-
-                  <div class="projects__model">
-                     <span class="projects__subtitle">AI & Web</span>
-
-                     <h2 class="projects__title">ChatGPT Clone</h2>
-
-                     <a href="https://drive.google.com/file/d/1otVkjCkzju5mqZdLEZF2f9PZDeL_B8tQ/view?usp=sharing" class="projects__button">
-                        View Demo <i class="ri-external-link-line"></i>
-                     </a>
-                     <a href="https://github.com/prajwalgowda7703/Praj-AI" class="projects__button">
-                        GitHub Repository <i class="ri-external-link-line"></i>
-                     </a>
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <img src="assets/img/text2image.png" alt="projects image" class="projects__img">
-
-                  <div class="projects__model">
-                     <span class="projects__subtitle">AI</span>
-
-                     <h2 class="projects__title">Image Generator Using Prompt</h2>
-
-                     <a href="https://text2image-mu.vercel.app/" class="projects__button">
-                        View Demo <i class="ri-external-link-line"></i>
-                     </a>
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <img src="assets/img/imageCaption.png" alt="projects image" class="projects__img">
-
-                  <div class="projects__model">
-                     <span class="projects__subtitle">AI & Web</span>
-
-                     <h2 class="projects__title">Image Caption Generator</h2>
-
-                     <a href="https://drive.google.com/file/d/1iZTeuUJddcdlYCIHbq2SxzwjGnHIqS5V/view?usp=sharing" class="projects__button">
-                        View Demo <i class="ri-external-link-line"></i>
-                     </a>
-                     <a href="https://github.com/prajwalgowda7703/Image-Caption-Generator" class="projects__button">
-                        GitHub Repository <i class="ri-external-link-line"></i>
-                     </a>
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <img src="assets/img/pizzaShop.png" alt="projects image" class="projects__img">
-
-                  <div class="projects__model">
-                     <span class="projects__subtitle">Web</span>
-
-                     <h2 class="projects__title">Pizza Shop</h2>
-
-                     <a href="https://drive.google.com/file/d/1WC0LtDPQy4uR_zuxucdsyFjBAwq7tnOm/view?usp=sharing" class="projects__button">
-                        View Demo <i class="ri-external-link-line"></i>
-                     </a>
-                     <a href="https://github.com/prajwalgowda7703/pizza-shop" class="projects__button">
-                        GitHub Repository <i class="ri-external-link-line"></i>
-                     </a>
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <img src="assets/img/TextSynthesis.png" alt="projects image" class="projects__img">
-
-                  <div class="projects__model">
-                     <span class="projects__subtitle">AI</span>
-
-                     <h2 class="projects__title">Lip-to-Speech: Text Synthesis</h2>
-
-                     <a href="https://github.com/prajwalgowda7703/TextSynthesis" class="projects__button">
-                        GitHub Repository <i class="ri-external-link-line"></i>
-                     </a>
-                  </div>
-               </article>
-            </div>
-         </section>
-
-         <!--==================== CONTACT ====================-->
-         <section class="contact section" id="contact">
-            <h3 class="section__subtitle">
-               Get In <span>Touch</span>
-            </h3>
-
-            <h2 class="section__title">
-               Contact Me
-            </h2>
-
-            <div class="contact__container container grid">
-               <form action="" class="contact__form" id="contact-form">
-                  <div class="contact__group">
-                     <input type="text" name="user_name" required placeholder="Name" class="contact__input">
-                     <input type="email" name="user_email" required placeholder="Email" class="contact__input">
-                  </div>
-
-                  <textarea name="user_project" required placeholder="Message" class="contact__input"></textarea>
-
-                  <p class="contact__message" id="contact-message"></p>
-
-                  <button type="submit" class="button contact__button">
-                     Send Message
-                  </button>
-               </form>
-            </div>
-         </section>
-      </main>
-
-      <!--==================== FOOTER ====================-->
-      <footer class="footer">
-         <div class="footer__container container grid">
-            <div>
-               <h1 class="footer__title">
-                  Prajwal <span>Gowda</span>
-               </h1>
-
-               <h2 class="footer__education">
-                  Computer Science Graduate
-               </h2>
-            </div>
-
-            <div class="footer__social">
-               <a href="https://github.com/prajwalgowda7703" target="_blank" class="footer__social-link">
-                  <i class="ri-github-line"></i>
-               </a>
-
-               <a href="https://www.linkedin.com/in/prajwal-gowda7703" target="_blank" class="footer__social-link">
-                  <i class="ri-linkedin-box-line"></i>
-               </a>
-
-               <a href="mailto:prajwalgowda7703@gmail.com" target="_blank" class="footer__social-link">
-                  <i class="ri-mail-line"></i>
-               </a>
-            </div>
-
-            <span class="footer__copy">
-               &#169; Copyright Prajwal Gowda. All rights reserved
-            </span>
-         </div>
-      </footer>
-
-      <!--========== SCROLL UP ==========-->
-      <a href="#" class="scrollup" id="scroll-up">
-         <i class="ri-arrow-up-line"></i>
-      </a>
-
-      <!--=============== SCROLLREVEAL ===============-->
-      <script src="/assets/js/scrollreveal.min.js"></script>
-
-      <!--=============== EMAIL JS ===============-->
-      <script
-         src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-      </script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prajwal Gowda, software and ML engineer</title>
+  <meta name="description" content="Prajwal Gowda is a software and ML engineer working on document search, medical imaging and wireless signals. MS in computer engineering, Stony Brook University.">
+  <meta name="author" content="Prajwal Gowda M">
+  <meta name="theme-color" content="#f6f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0c11" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://iamprajwal.vercel.app/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iamprajwal.vercel.app/">
+  <meta property="og:title" content="Prajwal Gowda, software and ML engineer">
+  <meta property="og:description" content="Document search, medical imaging and wireless signals. Five projects, one signal.">
+  <meta property="og:image" content="https://iamprajwal.vercel.app/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Five sheets of colored glass with one line of light passing through them">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Prajwal Gowda M",
+    "url": "https://iamprajwal.vercel.app/",
+    "jobTitle": "Software Engineer",
+    "email": "mailto:prajwalgowda7703@gmail.com",
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Stony Brook University" },
+      { "@type": "CollegeOrUniversity", "name": "K S School of Engineering and Management" }
+    ],
+    "sameAs": ["https://github.com/prajwalgowda7703", "https://www.linkedin.com/in/prajwal-gowda7703"]
+  }
+  </script>
+  <script>
+    (() => {
+      let saved
+      try { saved = localStorage.getItem('theme') } catch {}
+      const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      document.documentElement.classList.add('js')
+    })()
+  </script>
+  <link rel="preload" href="/src/fonts/wix-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <a class="skip" href="#papers">Skip to projects</a>
+  <div class="poster" aria-hidden="true"></div>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header class="nav glass">
+    <a class="nav-name" href="#top">Prajwal Gowda</a>
+    <nav aria-label="Main">
+      <a href="#papers">Work</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-tools">
+    <button type="button" class="icon" id="open-menu" aria-label="Open menu, Control K" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="5.75"/><path d="m15.5 15.5 3.75 3.75"/></svg>
+    </button>
+    <button type="button" class="icon theme" id="theme" aria-label="Switch to dark">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 4.75a7.25 7.25 0 0 1 0 14.5Z" fill="currentColor"/></svg>
+    </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top" data-stop="0">
+      <div class="hero-text">
+        <h1>Prajwal Gowda</h1>
+        <p class="lead">Software and ML engineer. I turn hard-to-read signals, scans and documents into clear answers.</p>
+        <div class="actions">
+          <a class="button" href="#papers">See the work</a>
+          <a class="button quiet" href="/Prajwal-Gowda-Resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+      <nav class="sheets" aria-label="Projects">
+        <a href="#papers"><span>Paper assistant</span></a>
+        <a href="#raodeblur"><span>RaoDeblur</span></a>
+        <a href="#medsam"><span>MedSAM study</span></a>
+        <a href="#mmwave"><span>mmWave estimation</span></a>
+        <a href="#captions"><span>Image captions</span></a>
+      </nav>
+    </section>
+
+    <section class="project amber" id="papers" data-stop="1" aria-labelledby="papers-title">
+      <div class="copy">
+        <h2 id="papers-title"><span class="roomy">Research </span>Paper Assistant</h2>
+        <p class="lead">Ask a long PDF a question. Get the answer and the page it came from.</p>
+        <p class="example"><strong>Example document</strong><a href="https://arxiv.org/abs/2507.00297"><cite>Natural Language Processing for African Languages</cite></a>, a 237-page PhD thesis by David Ifeoluwa Adelani, Saarland University, 2023.</p>
+        <div class="control">
+          <div class="segments" role="group" aria-label="Questions asked">
+            <button type="button" aria-pressed="true" data-paper="0">Spanish</button>
+            <button type="button" aria-pressed="false" data-paper="1">Word order</button>
+            <button type="button" aria-pressed="false" data-paper="2">Names</button>
+            <button type="button" aria-pressed="false" data-paper="3">World Cup</button>
+          </div>
+          <div class="output" aria-live="polite">
+            <p id="paper-question">Which African country has Spanish as an official language?</p>
+            <p id="paper-answer"><strong>“Equatorial Guinea is the only African country that makes use of Spanish as the official language.”</strong> Page 27</p>
+          </div>
+        </div>
+        <div class="links"><button type="button" class="open-study" data-study="papers" aria-haspopup="dialog">Read the case study<span class="sr"> for Research Paper Assistant</span></button></div>
+      </div>
+    </section>
+
+    <section class="project blue" id="raodeblur" data-stop="2" aria-labelledby="raodeblur-title">
+      <div class="copy">
+        <h2 id="raodeblur-title">RaoDeblur</h2>
+        <p class="lead">A web app that brings blurred medical scans back into focus.</p>
+        <p class="example"><strong>Example scan</strong>A brain MRI from BrainWeb, a simulated scan made for testing. I blurred it on purpose, then restored it.</p>
+        <div class="control">
+          <div class="segments" role="group" aria-label="Version of the scan">
+            <button type="button" aria-pressed="true" data-brain="0">Blurred</button>
+            <button type="button" aria-pressed="false" data-brain="1">Restored</button>
+            <button type="button" aria-pressed="false" data-brain="2">Original</button>
+          </div>
+        </div>
+        <p class="figure" aria-live="polite"><strong id="brain-value">24.3 dB</strong> <span id="brain-note">similarity to the original (PSNR), averaged over ten slices. Higher is better.</span></p>
+        <div class="links"><button type="button" class="open-study" data-study="raodeblur" aria-haspopup="dialog">Read the case study<span class="sr"> for RaoDeblur</span></button></div>
+      </div>
+    </section>
+
+    <section class="project coral" id="medsam" data-stop="3" aria-labelledby="medsam-title">
+      <div class="copy">
+        <h2 id="medsam-title">MedSAM study</h2>
+        <p class="lead">How well can one model outline very different organs?</p>
+        <p class="example"><strong>Example scans</strong>A spleen CT and a hippocampus MRI from the <a href="http://medicaldecathlon.com/">Medical Segmentation Decathlon</a>. White is the true edge, coral is MedSAM.</p>
+        <div class="control">
+          <div class="segments" role="group" aria-label="Scan">
+            <button type="button" aria-pressed="true" data-organ="0">Spleen, CT</button>
+            <button type="button" aria-pressed="false" data-organ="1">Hippocampus, MRI</button>
+          </div>
+          <div class="slider">
+            <label for="slice">Slice</label>
+            <output id="slice-value" for="slice">29 of 55</output>
+            <input id="slice" type="range" min="0" max="4" value="2" autocomplete="off">
+          </div>
+        </div>
+        <p class="figure" aria-live="polite"><strong id="dice">0.92</strong> <span id="dice-note">Dice score for this slice, where 1 is perfect. The spleen averages 0.91.</span></p>
+        <div class="links"><button type="button" class="open-study" data-study="medsam" aria-haspopup="dialog">Read the case study<span class="sr"> for the MedSAM study</span></button></div>
+      </div>
+    </section>
+
+    <section class="project teal" id="mmwave" data-stop="4" aria-labelledby="mmwave-title">
+      <div class="copy">
+        <h2 id="mmwave-title">mmWave estimation</h2>
+        <p class="lead">Finding the path for a wireless signal when the direct one is blocked.</p>
+        <p class="example"><strong>Example link</strong>A simulated base station with 16 antennas, reached through a 64-element reflecting surface.</p>
+        <div class="control">
+          <p class="label" id="pilots-label">Test signals sent</p>
+          <div class="segments" role="group" aria-label="Test signals sent">
+            <button type="button" aria-pressed="false" data-pilots="8">8</button>
+            <button type="button" aria-pressed="true" data-pilots="16">16</button>
+            <button type="button" aria-pressed="false" data-pilots="24">24</button>
+            <button type="button" aria-pressed="false" data-pilots="32">32</button>
+            <button type="button" aria-pressed="false" data-pilots="48">48</button>
+            <button type="button" aria-pressed="false" data-pilots="64">64</button>
+          </div>
+          <dl class="bars" aria-live="polite">
+            <div><dt>Least squares</dt><dd><i style="--v:0.789"></i><b>79%</b></dd></div>
+            <div><dt>LMMSE</dt><dd><i style="--v:0.742"></i><b>74%</b></dd></div>
+            <div><dt>Matching pursuit</dt><dd><i style="--v:0.166"></i><b>17%</b></dd></div>
+          </dl>
+          <p class="note" id="pilots-note">Error left in the estimate. At 16 signals, matching pursuit beats LMMSE by 6.5 dB.</p>
+        </div>
+        <div class="links"><button type="button" class="open-study" data-study="mmwave" aria-haspopup="dialog">Read the case study<span class="sr"> for mmWave estimation</span></button></div>
+      </div>
+    </section>
+
+    <section class="project violet" id="captions" data-stop="5" aria-labelledby="captions-title">
+      <div class="copy">
+        <h2 id="captions-title">Image captions</h2>
+        <p class="lead">One photo, described in four languages.</p>
+        <p class="example"><strong>Example photo</strong>A small bird eating seeds from someone’s hand. The captions are the app’s own words.</p>
+        <div class="control">
+          <div class="segments" role="group" aria-label="Caption language">
+            <button type="button" aria-pressed="true" data-language="0">English</button>
+            <button type="button" aria-pressed="false" data-language="1">Hindi</button>
+            <button type="button" aria-pressed="false" data-language="2">Kannada</button>
+            <button type="button" aria-pressed="false" data-language="3">Telugu</button>
+          </div>
+          <p class="output caption" id="caption" aria-live="polite" lang="en">A small bird standing on top of a bird feeder</p>
+        </div>
+        <p class="text">It got the bird right and mistook the hand for a feeder.</p>
+        <div class="links"><button type="button" class="open-study" data-study="captions" aria-haspopup="dialog">Read the case study<span class="sr"> for image captions</span></button><a href="https://drive.google.com/file/d/1iZTeuUJddcdlYCIHbq2SxzwjGnHIqS5V/view?usp=sharing">Watch the demo</a></div>
+      </div>
+    </section>
+
+    <div class="sheet" id="solid">
+    <section class="background" id="background" aria-labelledby="background-title">
+      <div class="wrap">
+        <h2 id="background-title">Background</h2>
+        <div class="grid">
+          <h3>Education</h3>
+          <ul class="rows">
+            <li><strong>Stony Brook University</strong><span>MS, Computer Engineering. GPA 3.82 of 4.0</span><time>Dec 2026</time></li>
+            <li><strong>K S School of Engineering and Management</strong><span>BE, Computer Science and Engineering (VTU). CGPA 8.45 of 10</span><time>May 2024</time></li>
+          </ul>
+          <h3>Experience</h3>
+          <ul class="rows">
+            <li><strong>Prinston Smart Engineers</strong><span>Full Stack Developer Intern. Node.js and MongoDB APIs for a React app, delivered in two months</span><time>Aug to Sep 2023</time></li>
+            <li><strong>Compsoft Technologies</strong><span>AI Engineer Intern. Tested a lip-to-speech pipeline on real videos and documented its gaps</span><time>Mar to Apr 2023</time></li>
+          </ul>
+          <h3>Published</h3>
+          <ul class="rows">
+            <li><strong>Captionify</strong><span>Bridging the Gap between Vision and Language with Neural Networks. IJRASET, with Bindu K P and M Rohini</span><time>May 2024</time></li>
+          </ul>
+          <h3>Also built</h3>
+          <ul class="rows">
+            <li><strong>Praj AI</strong><span>A Gemini chat app with accounts and saved conversations</span><span class="links"><a href="https://github.com/prajwalgowda7703/Praj-AI" aria-label="Praj AI code">Code</a><a href="https://drive.google.com/file/d/1otVkjCkzju5mqZdLEZF2f9PZDeL_B8tQ/view?usp=sharing" aria-label="Praj AI demo">Demo</a></span></li>
+            <li><strong>Pizza Shop</strong><span>Online ordering with Stripe checkout</span><span class="links"><a href="https://github.com/prajwalgowda7703/pizza-shop" aria-label="Pizza Shop code">Code</a><a href="https://drive.google.com/file/d/1WC0LtDPQy4uR_zuxucdsyFjBAwq7tnOm/view?usp=sharing" aria-label="Pizza Shop demo">Demo</a></span></li>
+          </ul>
+          <h3>Tools</h3>
+          <dl class="tools">
+            <div><dt>Languages</dt><dd>Python, Java, C++, JavaScript</dd></div>
+            <div><dt>AI and ML</dt><dd>PyTorch, TensorFlow, Keras, Hugging Face Transformers, OpenCV, scikit-learn, NumPy, RAG</dd></div>
+            <div><dt>Web</dt><dd>React, Node.js, FastAPI, Flask, REST APIs</dd></div>
+            <div><dt>Data and platform</dt><dd>MySQL, MongoDB, Chroma, Git, Linux, Vercel, Render, Google Colab</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="contact" id="contact" data-stop="6">
+    <div class="contact-text">
+      <h2>Let’s talk.</h2>
+      <p class="lead">I’m looking for a software or ML engineering role.</p>
+      <div class="actions">
+        <a class="button" href="mailto:prajwalgowda7703@gmail.com">prajwalgowda7703@gmail.com</a>
+      </div>
+      <p class="links"><a href="https://github.com/prajwalgowda7703">GitHub</a><a href="https://www.linkedin.com/in/prajwal-gowda7703">LinkedIn</a><a href="/Prajwal-Gowda-Resume.pdf" download>Resume</a></p>
+    </div>
+    <button type="button" class="motion glass" id="motion">Pause motion</button>
+  </footer>
+
+  <dialog class="study glass" id="study" aria-label="Case study">
+    <button type="button" class="icon close" id="close-study" aria-label="Close case study"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="m7 7 10 10M17 7 7 17"/></svg></button>
+    <div class="study-body" id="study-body" tabindex="-1">
+      <article class="amber" data-case="papers" hidden>
+        <p class="when">In progress</p>
+        <h2>Research Paper Assistant</h2>
+        <p class="lead">A correct page came first for 22 of 30 test questions, up from 12.</p>
+        <h3>The problem</h3>
+        <p>Searching a 237-page thesis by embeddings alone put a correct page first for only 12 of 30 test questions.</p>
+        <h3>What I did</h3>
+        <p>I tracked pages through extraction, split the text into overlapping chunks, and added a cross-encoder that rereads the 20 closest passages before answering.</p>
+        <h3>What came out</h3>
+        <p>A correct page now comes first for 22 of 30 questions, for about one extra second each on a laptop. It is a small test, with AI-written questions about <a href="https://arxiv.org/abs/2507.00297">one thesis</a>, shared under CC BY 4.0.</p>
+        <h3>More answers from the same thesis</h3>
+        <dl class="asked">
+          <div><dt>Which African language is the only one Joshi et al. place in class 3?</dt><dd>“Afrikaans is the only African language with a class 3.” Page 32</dd></div>
+          <div><dt>What is the mission of Masakhane?</dt><dd>“…to strengthen and spur NLP research in African languages, for Africans, by Africans.” Page 56</dd></div>
+          <div><dt>How much were the MasakhaNER 2.0 annotators paid per hour?</dt><dd>“Not found in this document.” It missed this one. Page 129 says $10</dd></div>
+        </dl>
+        <h3>What it still gets wrong</h3>
+        <p>A page number isn’t proof. Three of 30 LLM answers were wrong while citing a real page, so the app warns when an answer uses names or numbers that aren’t in the source.</p>
+        <p class="stack">Python, Chroma, MiniLM embeddings, cross-encoder, Streamlit</p>
+      </article>
+      <article class="blue" data-case="raodeblur" hidden>
+        <p class="when">In progress</p>
+        <h2>RaoDeblur</h2>
+        <p class="lead">Sharpens DICOM, NIfTI and TIFF images through one REST API.</p>
+        <h3>The problem</h3>
+        <p>Medical images arrive in formats that browsers can’t show, and blur hides the detail people need to see.</p>
+        <h3>What I’m building</h3>
+        <p>A FastAPI service reads the files and applies Rao Transform deblurring. It extends research with Prof. Murali Subbarao.</p>
+        <h3>Results on ten brain slices</h3>
+        <div class="table"><table>
+          <thead><tr><th scope="col">Method</th><th scope="col">PSNR</th><th scope="col">SSIM</th><th scope="col">Time a slice</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Blurred, as given</th><td>24.3 dB</td><td>0.746</td><td></td></tr>
+            <tr class="best"><th scope="row">Rao Transform</th><td>26.2 dB</td><td>0.797</td><td>0.001 s</td></tr>
+            <tr><th scope="row">Richardson–Lucy, 50 steps</th><td>26.0 dB</td><td>0.800</td><td>0.288 s</td></tr>
+            <tr><th scope="row">Both combined, 50 steps</th><td>26.2 dB</td><td>0.805</td><td>0.170 s</td></tr>
+            <tr><th scope="row">Wiener filter</th><td>14.3 dB</td><td>0.388</td><td>0.004 s</td></tr>
+          </tbody>
+        </table></div>
+        <p>The Rao Transform matched the slower method in about a millisecond. These results come from the research the app builds on, using the <a href="https://brainweb.bic.mni.mcgill.ca/">BrainWeb</a> scan.</p>
+        <h3>A design choice</h3>
+        <p>The server converts every image to PNG for display. File formats stay separate from the processing and from the browser.</p>
+        <p class="stack">FastAPI, JavaScript, REST API</p>
+      </article>
+      <article class="coral" data-case="medsam" hidden>
+        <p class="when">2026</p>
+        <h2>MedSAM study</h2>
+        <p class="lead">0.91 Dice on spleen CT, 0.54 on hippocampus MRI.</p>
+        <h3>The question</h3>
+        <p>A model that outlines one organ well can fail on another. I wanted to see where that line falls.</p>
+        <h3>What I did</h3>
+        <p>Under Prof. Youngwook Kim, I ran MedSAM and MedSAM2 on CT and MRI scans and scored the outlines with Dice, where 1.00 is a perfect match.</p>
+        <h3>Every slice I scored</h3>
+        <figure class="slices">
+          <div role="img" aria-label="Dice scores for five spleen slices, from 0.82 to 0.96"><span><i style="--v:0.819"></i><i style="--v:0.956"></i><i style="--v:0.919"></i><i style="--v:0.909"></i><i style="--v:0.945"></i></span><figcaption>Spleen CT, 5 slices, average 0.91</figcaption></div>
+          <div role="img" aria-label="Dice scores for 21 hippocampus slices, from 0.31 to 0.67"><span><i style="--v:0.414"></i><i style="--v:0.538"></i><i style="--v:0.579"></i><i style="--v:0.554"></i><i style="--v:0.603"></i><i style="--v:0.606"></i><i style="--v:0.609"></i><i style="--v:0.669"></i><i style="--v:0.612"></i><i style="--v:0.592"></i><i style="--v:0.622"></i><i style="--v:0.608"></i><i style="--v:0.559"></i><i style="--v:0.575"></i><i style="--v:0.596"></i><i style="--v:0.571"></i><i style="--v:0.492"></i><i style="--v:0.487"></i><i style="--v:0.411"></i><i style="--v:0.345"></i><i style="--v:0.31"></i></span><figcaption>Hippocampus MRI, 21 slices, average 0.54</figcaption></div>
+        </figure>
+        <p>One scan of each, from the <a href="http://medicaldecathlon.com/">Medical Segmentation Decathlon</a> (CC BY-SA 4.0), which my outlined pictures share.</p>
+        <h3>What came out</h3>
+        <p>Accuracy followed the size and contrast of the structure. The spleen is large and clear. The hippocampus is small and faint.</p>
+        <p class="stack">Python, MedSAM, MedSAM2, Google Colab</p>
+      </article>
+      <article class="teal" data-case="mmwave" hidden>
+        <p class="when">Fall 2026</p>
+        <h2>mmWave estimation</h2>
+        <p class="lead">6.5 dB less error than LMMSE.</p>
+        <h3>The problem</h3>
+        <p>Millimeter-wave signals are fast but easily blocked. A reflecting surface can send them around an obstacle, but only if you know the channel, and measuring it costs time.</p>
+        <h3>What I did</h3>
+        <p>I compared 14 published estimators on paper, then simulated the classic ones on one link: 16 antennas, 64 surface elements and the direct path blocked.</p>
+        <h3>Error at each budget</h3>
+        <div class="table"><table>
+          <thead><tr><th scope="col">Test signals</th><th scope="col">Least squares</th><th scope="col">LMMSE</th><th scope="col">Matching pursuit</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">8</th><td>−0.5 dB</td><td>−0.6 dB</td><td>−0.7 dB</td></tr>
+            <tr class="best"><th scope="row">16</th><td>−1.0 dB</td><td>−1.3 dB</td><td>−7.8 dB</td></tr>
+            <tr><th scope="row">32</th><td>−2.4 dB</td><td>−3.2 dB</td><td>−14.8 dB</td></tr>
+            <tr><th scope="row">64</th><td>−8.1 dB</td><td>−11.9 dB</td><td>−18.4 dB</td></tr>
+          </tbody>
+        </table></div>
+        <p>Lower is better. Each value averages 200 simulated channels at a signal-to-noise ratio of 10 dB.</p>
+        <h3>The surprise</h3>
+        <p>A wrong assumption was worse than none. When LMMSE expected users on one side and they stood on the other, it did 3.7 dB worse than plain least squares, and the usual error check didn’t notice.</p>
+        <h3>The limits</h3>
+        <p>These are simulation results, not measurements on hardware.</p>
+        <p class="stack">Python, RIS simulation, orthogonal matching pursuit</p>
+      </article>
+      <article class="violet" data-case="captions" hidden>
+        <p class="when">Sep 2023 to May 2024</p>
+        <h2>Image captions</h2>
+        <p class="lead">Published in IJRASET, May 2024.</p>
+        <h3>The research</h3>
+        <p>I trained a captioning model on Flickr30k with ResNet-50 features and an LSTM decoder. We published it as “Captionify” in IJRASET.</p>
+        <h3>The app</h3>
+        <p>A Flask and MySQL web app captions uploads with a pretrained ViT-GPT2 model and translates the result.</p>
+        <h3>One photo, four captions</h3>
+        <dl class="asked">
+          <div><dt>English</dt><dd>A small bird standing on top of a bird feeder</dd></div>
+          <div><dt>Hindi</dt><dd lang="hi">एक छोटा पक्षी एक पक्षी फीडर के ऊपर खड़ा है</dd></div>
+          <div><dt>Kannada</dt><dd lang="kn">ಪಕ್ಷಿ ಫೀಡರ್ ಮೇಲೆ ನಿಂತಿರುವ ಸಣ್ಣ ಹಕ್ಕಿ</dd></div>
+          <div><dt>Telugu</dt><dd lang="te">పక్షి ఫీడర్ పైన ఒక చిన్న పక్షి నిలబడి ఉంది</dd></div>
+        </dl>
+        <p class="stack">Keras, PyTorch, Flask, MySQL</p>
+        <p class="links"><a href="https://github.com/prajwalgowda7703/Image-Caption-Generator">View the code</a><a href="https://drive.google.com/file/d/1iZTeuUJddcdlYCIHbq2SxzwjGnHIqS5V/view?usp=sharing">Watch the demo</a></p>
+      </article>
+      <div class="study-nav"><button type="button" id="study-back">Previous</button><button type="button" id="study-next">Next</button></div>
+    </div>
+  </dialog>
+
+  <dialog class="menu glass" id="menu" aria-label="Menu">
+    <input id="menu-input" type="text" role="combobox" aria-expanded="true" aria-controls="menu-list" aria-autocomplete="list" aria-label="Search the site" placeholder="Search projects, pages and settings" autocomplete="off" spellcheck="false">
+    <div id="menu-list" role="listbox" aria-label="Results"></div>
+  </dialog>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
 </html>

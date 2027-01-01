@@ -1,0 +1,13 @@
+node_modules/
+dist/
+_archive/
+.vercel/
+.impeccable/
+.env*
+*.log
+test-results/
+playwright-report/
+
+.claude/
+skills-lock.json
+portfolio/
