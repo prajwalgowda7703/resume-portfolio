@@ -165,4 +165,4 @@ Controls are fully rounded. The case study has a 2rem radius, and canvases have 
 
 ## Scrolling on phones and tablets
 
-Below 64rem nothing is pinned. Each project is as tall as its content, at least one screen, and its sheet of glass moves exactly with its text, so every swipe moves the page. Pinning the text there made the page feel stuck. On a phone held sideways, the text scrolls beside the glass. From 64rem up, the text still pauses for one screen while the glass settles.
+Below 64rem, and on any upright screen, nothing is pinned. Each project is as tall as its content, at least one screen, and its sheet of glass moves exactly with its text, so every swipe moves the page. Pinning the text there made the page feel stuck. On a phone held sideways, the text scrolls beside the glass. On wide screens from 64rem up, each project rests for a fifth of a screen, about two wheel clicks or half a swipe. A full screen of rest felt stuck there too.

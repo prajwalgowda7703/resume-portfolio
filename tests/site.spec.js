@@ -220,6 +220,25 @@ test('every swipe moves the page', async ({ page }, info) => {
   expect(swipes).toBeLessThanOrEqual(20)
 })
 
+test('projects pause only briefly and keep their titles in view', async ({ page }, info) => {
+  const sizes = info.project.name === 'phone' ? [[390, 844], [360, 640], [820, 1180], [1024, 1366]] : [[1920, 1080], [1440, 900], [1366, 650], [1280, 640], [1180, 820], [1024, 768]]
+  for (const [width, height] of sizes) {
+    await page.setViewportSize({ width, height })
+    await openPage(page)
+    const all = await page.locator('.project:not(.warm)').evaluateAll((list) => list.map((e) => {
+      const copy = e.querySelector('.copy')
+      const box = copy.getBoundingClientRect()
+      return { rest: e.offsetHeight - copy.offsetHeight, title: copy.querySelector('h2').getBoundingClientRect().top - box.top, end: copy.lastElementChild.getBoundingClientRect().bottom - box.top }
+    }))
+    expect(all).toHaveLength(5)
+    for (const one of all) {
+      expect(one.rest, `${width}x${height} rest`).toBeLessThanOrEqual(height * 0.2 + 1)
+      expect(one.title, `${width}x${height} title`).toBeGreaterThanOrEqual(68)
+      expect(one.end, `${width}x${height} end`).toBeLessThanOrEqual(height + 1)
+    }
+  }
+})
+
 test('a phone on its side shows whole projects', async ({ page }, info) => {
   test.skip(info.project.name !== 'phone', 'phones only')
   for (const size of [{ width: 844, height: 390 }, { width: 667, height: 375 }]) {

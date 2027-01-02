@@ -8,7 +8,7 @@ const stops = [...document.querySelectorAll('[data-stop]')]
 const sheets = [...document.querySelectorAll('.sheets a')]
 const navLinks = [...document.querySelectorAll('.nav nav a')]
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
-const flowing = matchMedia('(max-width: 63.99rem)')
+const flowing = matchMedia('(max-width: 63.99rem), (orientation: portrait)')
 const sideways = matchMedia('(orientation: landscape)')
 
 let resting = 0
